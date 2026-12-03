@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Microsoft 365 Copilot",
+    "owner": "IT Workplace Services",
+    "vendor": "Microsoft",
+    "description": "Generative AI assistant in Word, Outlook, Teams and Excel used by all employees for drafting, summarising and analysis.",
+    "answers": {
+      "role": "deployer", "is_ai_system": true, "excluded_scope": false,
+      "prohibited": [], "annex_i_product": false, "annex_iii": [], "art6_3_conditions": [],
+      "profiling": false, "transparency": ["interacts_with_people", "synthetic_content"],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": true,
+      "public_service": false, "workplace_use": true, "automated_decisions": false
+    }
+  },
+  {
+    "name": "TalentRank CV Screening",
+    "owner": "HR Recruiting",
+    "vendor": "TalentRank GmbH (fictional)",
+    "description": "Scores and ranks incoming job applications and suggests a shortlist to recruiters.",
+    "answers": {
+      "role": "deployer", "is_ai_system": true, "excluded_scope": false,
+      "prohibited": [], "annex_i_product": false, "annex_iii": ["employment"], "art6_3_conditions": [],
+      "profiling": true, "transparency": [],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": true,
+      "public_service": false, "workplace_use": false, "automated_decisions": false
+    }
+  },
+  {
+    "name": "Customer Support Chatbot",
+    "owner": "Customer Service",
+    "vendor": "Built in-house",
+    "description": "Answers customer questions on the website using an LLM with our product documentation.",
+    "answers": {
+      "role": "provider", "is_ai_system": true, "excluded_scope": false,
+      "prohibited": [], "annex_i_product": false, "annex_iii": [], "art6_3_conditions": [],
+      "profiling": false, "transparency": ["interacts_with_people"],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": true,
+      "public_service": false, "workplace_use": false, "automated_decisions": false
+    }
+  },
+  {
+    "name": "MoodSense Office Camera",
+    "owner": "Facility Management",
+    "vendor": "MoodSense Ltd (fictional)",
+    "description": "Pilot: cameras in open-plan offices estimate employee mood and stress levels for a wellbeing dashboard.",
+    "answers": {
+      "role": "deployer", "is_ai_system": true, "excluded_scope": false,
+      "prohibited": ["emotion_work_education"], "annex_i_product": false, "annex_iii": ["biometrics"], "art6_3_conditions": [],
+      "profiling": true, "transparency": ["emotion_or_biometric_categorisation"],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": true,
+      "public_service": false, "workplace_use": true, "automated_decisions": false
+    }
+  },
+  {
+    "name": "Application Document Sorter",
+    "owner": "HR Operations",
+    "vendor": "Built in-house",
+    "description": "Sorts uploaded application files into folders (CV, certificates, cover letter). Recruiters do all evaluation.",
+    "answers": {
+      "role": "provider", "is_ai_system": true, "excluded_scope": false,
+      "prohibited": [], "annex_i_product": false, "annex_iii": ["employment"], "art6_3_conditions": ["narrow_procedural"],
+      "profiling": false, "transparency": [],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": true,
+      "public_service": false, "workplace_use": false, "automated_decisions": false
+    }
+  },
+  {
+    "name": "Machine Failure Predictor",
+    "owner": "Production Engineering",
+    "vendor": "Built in-house",
+    "description": "Predicts machine breakdowns from sensor data so maintenance can be planned (not a safety component).",
+    "answers": {
+      "role": "provider", "is_ai_system": true, "excluded_scope": false,
+      "prohibited": [], "annex_i_product": false, "annex_iii": [], "art6_3_conditions": [],
+      "profiling": false, "transparency": [],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": false,
+      "public_service": false, "workplace_use": false, "automated_decisions": false
+    }
+  },
+  {
+    "name": "Email Spam Filter",
+    "owner": "IT Security",
+    "vendor": "Microsoft",
+    "description": "Machine-learning spam and phishing filter in the email gateway.",
+    "answers": {
+      "role": "deployer", "is_ai_system": true, "excluded_scope": false,
+      "prohibited": [], "annex_i_product": false, "annex_iii": [], "art6_3_conditions": [],
+      "profiling": false, "transparency": [],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": true,
+      "public_service": false, "workplace_use": false, "automated_decisions": false
+    }
+  },
+  {
+    "name": "Travel Expense Rules Macro",
+    "owner": "Finance",
+    "vendor": "Built in-house",
+    "description": "Excel macro that flags expenses above fixed limits. Pure if-then rules written by people.",
+    "answers": {
+      "role": "provider", "is_ai_system": false, "excluded_scope": false,
+      "prohibited": [], "annex_i_product": false, "annex_iii": [], "art6_3_conditions": [],
+      "profiling": false, "transparency": [],
+      "gpai_provider": false, "gpai_systemic": false, "personal_data": true,
+      "public_service": false, "workplace_use": false, "automated_decisions": false
+    }
+  }
+]
