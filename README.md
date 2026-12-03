@@ -70,6 +70,15 @@ python -m pytest -q
 
 See the full generated report in [`docs/sample_report.md`](docs/sample_report.md).
 
+## Policy and training pack
+
+The register is one part of an AI governance setup. This repo also includes:
+
+- [AI Usage Policy – Microsoft 365 Copilot](docs/AI-Usage-Policy-Copilot.pdf): approved tools, data classes, rules and roles. Each rule cites the EU AI Act or GDPR article it comes from.
+- [Using Copilot Safely – employee training](docs/Copilot-Training.pdf): a 10-slide AI literacy training (EU AI Act Art. 4), with speaker notes.
+
+The policy tells staff to submit every new AI tool to the AI system register, which is the classifier in this repo.
+
 ## How the classification works
 
 ```
